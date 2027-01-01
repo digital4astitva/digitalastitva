@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="keywords"
+    content="Digital Astitva, Nepal web development, websites, CMS, RMS, Restora, Khante Pinte, Sushant Basnet, Sankalpa Baral, Prayas Regmi, Sanskar Ghimire"
+  />
+  <meta
+    name="description"
+    content="Digital Astitva builds custom websites, CMS, RMS, and modern digital products — founded by Sushant Basnet, Sankalpa Baral, Prayas Regmi, and Sanskar Ghimire."
+  />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./assets/css/style.css" />
+  <!-- Font Awesome 6 -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  <!-- Transparent Digital Astitva Favicon -->
+  <link id="favicon" rel="shortcut icon" href="./assets/images/da-logo-transparent.png" type="image/png" />
+  <title>Digital Astitva | Websites, CMS &amp; RMS Studio</title>
+
+  <script>
+    /* Apply system or saved Light/Dark theme before first paint (no flash) */
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem("digital-astitva-theme"); } catch (e) {}
+      var sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-theme", saved || (sysDark ? "dark" : "light"));
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Navbar Starts -->
+  <header>
+    <a href="#home" class="logo">
+      <img src="./assets/images/da-logo-transparent.png" alt="Digital Astitva Transparent Logo" width="44" height="44" />
+      <span>Digital Astitva</span>
+    </a>
+
+    <div class="header-right">
+      <nav class="navbar" aria-label="Primary Navigation">
+        <ul>
+          <li><a class="active" href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Services</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#founders">Founders</a></li>
+          <li><a href="#experience">Journey</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle light and dark theme" title="Switch Light / Dark Mode">
+          <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+          <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+        </button>
+        <button type="button" id="menu" class="fa-solid fa-bars" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+      </div>
+    </div>
+  </header>
+  <!-- Navbar Ends -->
+
+  <!-- Hero Section Starts -->
+  <section class="home" id="home">
+    <div id="particles-js"></div>
+
+    <div class="content">
+      <div class="hero-live-strip">
+        <a href="https://thekhantepinte.com.np" target="_blank" rel="noopener noreferrer" class="live-chip">
+          <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+          <span>Khante Pinte &middot; Live</span>
+        </a>
+        <a href="https://restora-ochre.vercel.app/" target="_blank" rel="noopener noreferrer" class="live-chip">
+          <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+          <span>Restora RMS &middot; Live Now</span>
+        </a>
+      </div>
+
+      <h2>
+        Welcome to,<br />
+        Digital <span>Astitva</span>
+      </h2>
+      <p class="typing-line">We build <span class="typing-text"></span></p>
+      <p class="hero-note">
+        A Nepal-based digital studio crafting fast <strong>Websites</strong>, custom <strong>CMS</strong>,
+        <strong>RMS</strong> platforms, and cohesive digital experiences — built directly by our four founders.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#work" class="btn">
+          <span>Explore Our Work</span>
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          <span>Start a Project</span>
+        </a>
+      </div>
+
+      <div class="socials">
+        <ul class="social-icons">
+          <li>
+            <a class="whatsapp" aria-label="WhatsApp" href="https://wa.me/9779801757204" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li>
+            <a class="instagram" aria-label="Instagram" href="https://instagram.com/digital.astitva" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li>
+            <a class="tiktok" aria-label="TikTok" href="https://www.tiktok.com/@digital.astitva" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li>
+            <a class="mail" aria-label="Gmail" href="mailto:digitalastitva.np@gmail.com">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li>
+            <a class="globe" aria-label="Restora Live Platform" href="https://restora-ochre.vercel.app/" target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-globe" aria-hidden="true"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="image">
+      <div class="hero-emblem-shell">
+        <img
+          draggable="false"
+          class="tilt"
+          src="./assets/images/da-logo-transparent.png"
+          alt="Digital Astitva Transparent Emblem"
+          width="420"
+          height="420"
+        />
+      </div>
+    </div>
+  </section>
+  <!-- Hero Section Ends -->
+
+  <!-- About Section Starts -->
+  <section class="about" id="about">
+    <div class="section-kicker"><i class="fa-solid fa-building" aria-hidden="true"></i> Who We Are</div>
+    <h2 class="heading">About <span>Digital Astitva</span></h2>
+    <p class="section-sub">
+      Four founders working hands-on to build dependable websites, CMS, and RMS platforms for modern businesses.
+    </p>
+
+    <div class="row">
+      <div class="image">
+        <div class="logo-showcase tilt">
+          <img
+            draggable="false"
+            src="./assets/images/da-logo-transparent.png"
+            alt="Digital Astitva Transparent Logo"
+            width="320"
+            height="320"
+          />
+          <div class="showcase-metrics">
+            <div>
+              <strong>04</strong>
+              <span>Founders</span>
+            </div>
+            <div>
+              <strong>Live</strong>
+              <span>Khante Pinte</span>
+            </div>
+            <div>
+              <strong>Live</strong>
+              <span>Restora RMS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <h3>We are Digital Astitva</h3>
+        <span class="tag">Websites &middot; CMS &middot; RMS &middot; Digital Solutions</span>
+
+        <p>
+          Digital Astitva is a Nepal-based technology and creative team founded by
+          <strong>Sushant Basnet</strong>, <strong>Sankalpa Baral</strong>, <strong>Prayas Regmi</strong>,
+          and <strong>Sanskar Ghimire</strong>. We specialize in modern <strong>Websites</strong>,
+          <strong>Content Management Systems (CMS)</strong>, and <strong>Restaurant Management Systems (RMS)</strong>
+          backed by clean UI/UX design, reliable engineering, and digital media support.
+        </p>
+        <p>
+          We have delivered live production platforms including <strong>Khante Pinte (thekhantepinte.com.np)</strong>
+          and our flagship RMS product <strong>Restora (restora-ochre.vercel.app)</strong>, launched on January 1.
+        </p>
+
+        <div class="box-container">
+          <div class="box">
+            <p><span>Email: </span><a href="mailto:digitalastitva.np@gmail.com">digitalastitva.np@gmail.com</a></p>
+            <p><span>WhatsApp: </span><a href="https://wa.me/9779801757204" target="_blank" rel="noopener noreferrer">+977 9801757204</a></p>
+          </div>
+          <div class="box">
+            <p><span>Instagram / TikTok: </span>@digital.astitva</p>
+            <p><span>Location: </span>Nepal</p>
+          </div>
+        </div>
+
+        <div class="resumebtn">
+          <a href="#contact" class="btn">
+            <span>Work With Us</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- About Section Ends -->
+
+  <!-- Services / What We Build Section Starts -->
+  <section class="skills" id="skills">
+    <div class="section-kicker"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Core Capabilities</div>
+    <h2 class="heading">What We <span>Build</span></h2>
+    <p class="section-sub">
+      Focused on websites, CMS, RMS, full-stack platforms, creative production, and digital brand growth.
+    </p>
+
+    <div class="container">
+      <div class="row" id="skillsContainer">
+        <div class="bar">
+          <div class="info">
+            <div class="skill-icon-box"><i class="fa-solid fa-globe" aria-hidden="true"></i></div>
+            <span>Custom Websites</span>
+            <small>Fast, responsive business &amp; hospitality websites</small>
+          </div>
+        </div>
+        <div class="bar">
+          <div class="info">
+            <div class="skill-icon-box"><i class="fa-solid fa-sliders" aria-hidden="true"></i></div>
+            <span>CMS Platforms</span>
+            <small>Clean, easy-to-manage content systems</small>
+          </div>
+        </div>
+        <div class="bar">
+          <div class="info">
+            <div class="skill-icon-box"><i class="fa-solid fa-utensils" aria-hidden="true"></i></div>
+            <span>RMS Systems</span>
+            <small>Modern restaurant management software</small>
+          </div>
+        </div>
+        <div class="bar">
+          <div class="info">
+            <div class="skill-icon-box"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></div>
+            <span>Full-Stack Apps</span>
+            <small>Scalable frontend, backend &amp; API builds</small>
+          </div>
+        </div>
+        <div class="bar">
+          <div class="info">
+            <div class="skill-icon-box"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i></div>
+            <span>UI/UX Design</span>
+            <small>Intuitive layouts &amp; digital experience design</small>
+          </div>
+        </div>
+        <div class="bar">
+          <div class="info">
+            <div class="skill-icon-box"><i class="fa-solid fa-database" aria-hidden="true"></i></div>
+            <span>Backend &amp; APIs</span>
+            <small>Structured architecture &amp; system integration</small>
+          </div>
+        </div>
+        <div class="bar">
+          <div class="info">
+            <div class="skill-icon-box"><i class="fa-solid fa-bug-slash" aria-hidden="true"></i></div>
+            <span>QA &amp; Testing</span>
+            <small>Quality assurance &amp; system optimization</small>
+          </div>
+        </div>
+        <div class="bar">
+          <div class="info">
+            <div class="skill-icon-box"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></div>
+            <span>Project Delivery</span>
+            <small>Clear technical planning &amp; client relations</small>
+          </div>
+        </div>
+        <div class="bar">
+          <div class="info">
+            <div class="skill-icon-box"><i class="fa-solid fa-palette" aria-hidden="true"></i></div>
+            <span>Graphic Design</span>
+            <small>Brand identities, posters &amp; visual art</small>
+          </div>
+        </div>
+        <div class="bar">
+          <div class="info">
+            <div class="skill-icon-box"><i class="fa-solid fa-clapperboard" aria-hidden="true"></i></div>
+            <span>Motion &amp; Video</span>
+            <small>Video editing, motion graphics &amp; animation</small>
+          </div>
+        </div>
+        <div class="bar">
+          <div class="info">
+            <div class="skill-icon-box"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i></div>
+            <span>Digital Marketing</span>
+            <small>Social media strategy &amp; content management</small>
+          </div>
+        </div>
+        <div class="bar">
+          <div class="info">
+            <div class="skill-icon-box"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></div>
+            <span>Responsive Web</span>
+            <small>Polished across desktop, tablet &amp; mobile</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Services Section Ends -->
+
+  <!-- Work / Projects Section Starts -->
+  <section class="work" id="work">
+    <div class="section-kicker"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Live Portfolio</div>
+    <h2 class="heading">Projects <span>Made</span></h2>
+    <p class="section-sub">
+      Production client websites and our flagship Restaurant Management System (RMS) — both live online.
+    </p>
+
+    <div class="work-grid">
+      <!-- Project 1: Khante Pinte -->
+      <article class="project-card tilt">
+        <div class="project-browser-bar">
+          <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+          <a href="https://thekhantepinte.com.np" target="_blank" rel="noopener noreferrer" class="browser-url">
+            <i class="fa-solid fa-lock" aria-hidden="true"></i>
+            thekhantepinte.com.np
+          </a>
+        </div>
+        <div class="project-visual project-visual--khante">
+          <div class="project-logo-ring">
+            <img
+              draggable="false"
+              src="./assets/images/khante-pinte-logo.jpg"
+              alt="Khante Pinte Official Logo"
+              width="138"
+              height="138"
+              loading="lazy"
+            />
+          </div>
+          <div class="project-visual-title">Khante Pinte</div>
+          <div class="project-visual-sub">Official Brand &amp; Hospitality Website</div>
+        </div>
+        <div class="project-body">
+          <div class="project-head-row">
+            <h3>Khante Pinte</h3>
+            <span class="live-pill"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Live Website</span>
+          </div>
+          <p>
+            Official website designed, built, tested, and deployed by Digital Astitva for
+            <strong>Khante Pinte</strong> at <strong>thekhantepinte.com.np</strong> — combining fast
+            performance, clean brand presentation, and smooth mobile browsing.
+          </p>
+          <div class="project-meta-tags">
+            <span>Custom Website</span>
+            <span>UI/UX Design</span>
+            <span>Responsive Web</span>
+            <span>QA Tested</span>
+          </div>
+          <div class="project-btns">
+            <a href="https://thekhantepinte.com.np" target="_blank" rel="noopener noreferrer" class="p-btn">
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              Visit Live Site
+            </a>
+            <a href="#contact" class="p-btn p-btn-secondary" data-prefill="Website project similar to Khante Pinte">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              Build Yours
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2: Restora (LIVE on Vercel with Uploaded Logo) -->
+      <article class="project-card tilt">
+        <div class="project-browser-bar">
+          <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+          <a href="https://restora-ochre.vercel.app/" target="_blank" rel="noopener noreferrer" class="browser-url">
+            <i class="fa-solid fa-lock" aria-hidden="true"></i>
+            restora-ochre.vercel.app
+          </a>
+        </div>
+        <div class="project-visual project-visual--restora">
+          <div class="project-logo-ring">
+            <img
+              draggable="false"
+              src="./assets/images/restora-logo.png"
+              alt="Restora Official Logo"
+              width="138"
+              height="138"
+              loading="lazy"
+            />
+          </div>
+          <div class="project-visual-title">Restora</div>
+          <div class="project-visual-sub">Restaurant Management System (RMS) &middot; Launched Jan 1</div>
+        </div>
+        <div class="project-body">
+          <div class="project-head-row">
+            <h3>Restora (RMS)</h3>
+            <span class="live-pill"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Live Now</span>
+          </div>
+          <p>
+            Digital Astitva&rsquo;s flagship <strong>Restaurant Management System (RMS)</strong> — launched on
+            January 1 and live at <strong>restora-ochre.vercel.app</strong>. Built to streamline menus,
+            orders, and daily hospitality operations with a clean modern interface.
+          </p>
+          <div class="project-meta-tags">
+            <span>RMS Platform</span>
+            <span>Full-Stack Build</span>
+            <span>Launched Jan 1</span>
+            <span>By Digital Astitva</span>
+          </div>
+          <div class="project-btns">
+            <a href="https://restora-ochre.vercel.app/" target="_blank" rel="noopener noreferrer" class="p-btn">
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              Open Restora Live
+            </a>
+            <a
+              href="https://wa.me/9779801757204?text=Hi%20Digital%20Astitva%2C%20I%27d%20like%20a%20demo%20of%20Restora%20RMS!"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="p-btn p-btn-secondary"
+            >
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              Request Demo
+            </a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+  <!-- Work Section Ends -->
+
+  <!-- Founders Section Starts (All 4 are Founders) -->
+  <section class="founders" id="founders">
+    <div class="section-kicker"><i class="fa-solid fa-users" aria-hidden="true"></i> Leadership</div>
+    <h2 class="heading">Meet Our <span>Founders</span></h2>
+    <p class="section-sub">
+      Four founders working directly with clients across creative direction, software engineering,
+      project leadership, and digital media.
+    </p>
+
+    <div class="founders-grid">
+      <!-- Founder 1: Sushant Basnet -->
+      <article class="founder-card">
+        <div class="photo-box">
+          <img
+            draggable="false"
+            src="./assets/images/sushant-basnet.jpg"
+            alt="Sushant Basnet — Founder, UI/UX &amp; Creative Director"
+            class="pos-sushant"
+            width="480"
+            height="600"
+            loading="lazy"
+          />
+        </div>
+        <div class="info-box">
+          <span class="founder-badge"><i class="fa-solid fa-award" aria-hidden="true"></i> Founder</span>
+          <h3>Sushant Basnet</h3>
+          <p class="founder-title">UI/UX &amp; Creative Director</p>
+          <ul class="founder-skills-list">
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>UI/UX Design</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Frontend &amp; Backend Development</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Graphic Design</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Motion Graphics &amp; Animation</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Visual Artist</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Digital Experience Design</span></li>
+          </ul>
+          <div class="card-actions">
+            <button type="button" class="profile-btn" data-open-founder="sushant">
+              <i class="fa-solid fa-user" aria-hidden="true"></i>
+              <span>View Full Profile</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Founder 2: Sankalpa Baral -->
+      <article class="founder-card">
+        <div class="photo-box">
+          <img
+            draggable="false"
+            src="./assets/images/sankalpa-baral-portrait.jpg"
+            alt="Sankalpa Baral — Founder, Lead Software Engineer"
+            class="pos-sankalpa"
+            width="480"
+            height="600"
+            loading="lazy"
+          />
+        </div>
+        <div class="info-box">
+          <span class="founder-badge"><i class="fa-solid fa-award" aria-hidden="true"></i> Founder</span>
+          <h3>Sankalpa Baral</h3>
+          <p class="founder-title">Lead Software Engineer</p>
+          <ul class="founder-skills-list">
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Full-Stack Development</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Software Engineering</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Quality Assurance</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Application Testing</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>System Optimization</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Technical Problem Solving</span></li>
+          </ul>
+          <div class="card-actions">
+            <button type="button" class="profile-btn" data-open-founder="sankalpa">
+              <i class="fa-solid fa-user" aria-hidden="true"></i>
+              <span>View Full Profile</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Founder 3: Prayas Regmi -->
+      <article class="founder-card">
+        <div class="photo-box">
+          <img
+            draggable="false"
+            src="./assets/images/prayas-regmi.jpg"
+            alt="Prayas Regmi — Founder, Project &amp; Technology Manager"
+            class="pos-prayas"
+            width="480"
+            height="600"
+            loading="lazy"
+          />
+        </div>
+        <div class="info-box">
+          <span class="founder-badge"><i class="fa-solid fa-award" aria-hidden="true"></i> Founder</span>
+          <h3>Prayas Regmi</h3>
+          <p class="founder-title">Project &amp; Technology Manager</p>
+          <ul class="founder-skills-list">
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Backend Development</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Project Management</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>API Integration</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>System Architecture</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Client Relations</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Technical Planning</span></li>
+          </ul>
+          <div class="card-actions">
+            <button type="button" class="profile-btn" data-open-founder="prayas">
+              <i class="fa-solid fa-user" aria-hidden="true"></i>
+              <span>View Full Profile</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Founder 4: Sanskar Ghimire -->
+      <article class="founder-card">
+        <div class="photo-box">
+          <img
+            draggable="false"
+            src="./assets/images/sanskar-ghimire.jpg"
+            alt="Sanskar Ghimire — Founder, Frontend &amp; Digital Media Lead"
+            class="pos-sanskar"
+            width="480"
+            height="600"
+            loading="lazy"
+          />
+        </div>
+        <div class="info-box">
+          <span class="founder-badge"><i class="fa-solid fa-award" aria-hidden="true"></i> Founder</span>
+          <h3>Sanskar Ghimire</h3>
+          <p class="founder-title">Frontend &amp; Digital Media Lead</p>
+          <ul class="founder-skills-list">
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Frontend Development</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Social Media Strategy</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Digital Marketing</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Client Communication</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Responsive Web Design</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Content Management</span></li>
+          </ul>
+          <div class="card-actions">
+            <button type="button" class="profile-btn" data-open-founder="sanskar">
+              <i class="fa-solid fa-user" aria-hidden="true"></i>
+              <span>View Full Profile</span>
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+  <!-- Founders Section Ends -->
+
+  <!-- Journey / Timeline Section Starts -->
+  <section class="experience" id="experience">
+    <div class="section-kicker"><i class="fa-solid fa-timeline" aria-hidden="true"></i> Milestones</div>
+    <h2 class="heading">Our <span>Journey</span></h2>
+    <p class="section-sub">
+      Key milestones as we build websites, CMS, and RMS products in Nepal.
+    </p>
+
+    <div class="timeline">
+      <div class="container right">
+        <div class="content">
+          <span class="timeline-date">January 1 &middot; Live Release</span>
+          <div class="tag">
+            <h2>Restora RMS Launched</h2>
+          </div>
+          <div class="desc">
+            <h3>Live at restora-ochre.vercel.app</h3>
+            <p>Launched Restora, our flagship Restaurant Management System built in-house by Digital Astitva.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container left">
+        <div class="content">
+          <span class="timeline-date">Client Launch</span>
+          <div class="tag">
+            <h2>Khante Pinte Website</h2>
+          </div>
+          <div class="desc">
+            <h3>Live at thekhantepinte.com.np</h3>
+            <p>Designed, developed, tested, and deployed the official website for Khante Pinte.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container right">
+        <div class="content">
+          <span class="timeline-date">Core Focus</span>
+          <div class="tag">
+            <h2>Websites, CMS &amp; RMS Engineering</h2>
+          </div>
+          <div class="desc">
+            <h3>End-to-End Business Platforms</h3>
+            <p>Combining UI/UX design, full-stack engineering, quality assurance, and digital media support.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container left">
+        <div class="content">
+          <span class="timeline-date">Foundation</span>
+          <div class="tag">
+            <h2>Digital Astitva Founded</h2>
+          </div>
+          <div class="desc">
+            <h3>Four Founders Unite in Nepal</h3>
+            <p>Sushant Basnet, Sankalpa Baral, Prayas Regmi, and Sanskar Ghimire launch Digital Astitva.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Journey Section Ends -->
+
+  <!-- Contact Section Starts -->
+  <section class="contact" id="contact">
+    <div class="section-kicker"><i class="fa-solid fa-headset" aria-hidden="true"></i> Connect With Us</div>
+    <h2 class="heading">Get in <span>Touch</span></h2>
+    <p class="section-sub">
+      Ready for a custom website, CMS, RMS, or Restora demo? Reach out directly on WhatsApp or Gmail.
+    </p>
+
+    <div class="container">
+      <div class="content">
+        <div class="image-box">
+          <img draggable="false" src="./assets/images/contact1.png" alt="Contact Digital Astitva Illustration" />
+          <div class="quick-contact-pills">
+            <a href="https://wa.me/9779801757204" target="_blank" rel="noopener noreferrer" class="quick-pill">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              9801757204
+            </a>
+            <a href="mailto:digitalastitva.np@gmail.com" class="quick-pill">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              digitalastitva.np@gmail.com
+            </a>
+            <a href="https://instagram.com/digital.astitva" target="_blank" rel="noopener noreferrer" class="quick-pill">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+              @digital.astitva
+            </a>
+            <a href="https://www.tiktok.com/@digital.astitva" target="_blank" rel="noopener noreferrer" class="quick-pill">
+              <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+              @digital.astitva
+            </a>
+          </div>
+        </div>
+
+        <form id="contact-form">
+          <div class="form-group">
+            <div class="field">
+              <input type="text" id="contact-name" name="name" placeholder="Your Name" required />
+              <i class="fa-solid fa-user" aria-hidden="true"></i>
+            </div>
+            <div class="field">
+              <input type="email" id="contact-email" name="email" placeholder="Your Email" required />
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            </div>
+            <div class="field">
+              <input type="text" id="contact-phone" name="phone" placeholder="Phone / WhatsApp" />
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+            </div>
+            <div class="message">
+              <textarea id="contact-message" placeholder="Tell us about your Website, CMS, RMS, or Restora inquiry..." name="message" required></textarea>
+              <i class="fa-solid fa-comment-dots" aria-hidden="true"></i>
+            </div>
+          </div>
+          <div class="button-area">
+            <button type="button" class="btn-wa-submit" id="wa-submit-btn">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              Send on WhatsApp
+            </button>
+            <button type="submit">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              Send via Gmail
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+  <!-- Contact Section Ends -->
+
+  <!-- Footer Section Starts -->
+  <footer class="footer">
+    <div class="box-container">
+      <div class="box">
+        <div class="footer-logo-row">
+          <img src="./assets/images/da-logo-transparent.png" alt="Digital Astitva Transparent Logo" width="50" height="50" loading="lazy" />
+          <h3 style="margin-bottom: 0;">Digital Astitva</h3>
+        </div>
+        <p>
+          Building custom websites, CMS platforms, RMS solutions, and modern digital brands in Nepal.
+        </p>
+      </div>
+
+      <div class="box">
+        <h3>Quick Links</h3>
+        <div class="quick-links">
+          <a href="#home"><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Home</a>
+          <a href="#about"><i class="fa-solid fa-angle-right" aria-hidden="true"></i> About</a>
+          <a href="#skills"><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Services</a>
+          <a href="#work"><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Work</a>
+          <a href="#founders"><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Founders</a>
+          <a href="#contact"><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Contact</a>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Live Projects</h3>
+        <div class="quick-links">
+          <a href="https://thekhantepinte.com.np" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            Khante Pinte
+          </a>
+          <a href="https://restora-ochre.vercel.app/" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            Restora (RMS)
+          </a>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Contact Info</h3>
+        <p><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> +977 9801757204</p>
+        <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> digitalastitva.np@gmail.com</p>
+        <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Nepal</p>
+        <div class="share">
+          <a href="https://wa.me/9779801757204" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          </a>
+          <a href="https://instagram.com/digital.astitva" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.tiktok.com/@digital.astitva" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+          </a>
+          <a href="mailto:digitalastitva.np@gmail.com" aria-label="Gmail">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="credit">
+      &copy; <span id="footer-year">2027</span> <span>Digital Astitva</span> &middot; Founders: Sushant Basnet, Sankalpa Baral, Prayas Regmi &amp; Sanskar Ghimire
+    </div>
+  </footer>
+  <!-- Footer Section Ends -->
+
+  <!-- Scroll Back to Top -->
+  <a href="#home" aria-label="Scroll to top" id="scroll-top">
+    <i class="fa-solid fa-angle-up" aria-hidden="true"></i>
+  </a>
+
+  <!-- Founder Profile Modal -->
+  <div class="modal" id="founder-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close founder profile">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img id="modal-img" src="" alt="" />
+          <div class="modal-media-caption" id="modal-caption"></div>
+        </div>
+        <div class="modal-content">
+          <span class="founder-badge"><i class="fa-solid fa-award" aria-hidden="true"></i> Founder</span>
+          <h3 id="modal-name"></h3>
+          <p class="modal-role" id="modal-role"></p>
+          <p class="modal-bio" id="modal-bio"></p>
+
+          <div class="modal-photo-switch" id="modal-photo-switch">
+            <button type="button" class="switch-btn is-active" id="btn-show-workshop">
+              <i class="fa-solid fa-microphone-lines" aria-hidden="true"></i>
+              Workshop Photo
+            </button>
+            <button type="button" class="switch-btn" id="btn-show-portrait">
+              <i class="fa-solid fa-user" aria-hidden="true"></i>
+              Founder Portrait
+            </button>
+          </div>
+
+          <ul class="modal-list" id="modal-list"></ul>
+          <div class="founder-tags" id="modal-tags"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="./assets/js/particles.min.js"></script>
+  <script src="./assets/js/app.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="./assets/js/script.js"></script>
+</body>
+</html>
